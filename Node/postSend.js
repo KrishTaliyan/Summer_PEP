@@ -19,7 +19,8 @@ app.get("/student/:name/course/:course", (req, res) => {
             s.name === req.params.name &&
             s.course === req.params.course
     );
-
+                                                                                                                                
+    
     if (student) {
         res.send(student);
     } else {
