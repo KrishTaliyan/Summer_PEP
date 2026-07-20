@@ -11,15 +11,15 @@ function ThemeProvider({ children }) {
 
   return (
     <ThemeContext.Provider value={{ darkMode, toggleTheme }}>
-      <div
-        className={
-          darkMode
-            ? "bg-gray-900 text-white min-h-screen"
-            : "bg-white text-black min-h-screen"
-        }
-      >
+            <div
+        className={`${
+            darkMode
+            ? "bg-red-400 text-white"
+            : "bg-purple-300 text-black"
+        } min-h-screen flex flex-col`}
+        >
         {children}
-      </div>
+        </div>
     </ThemeContext.Provider>
   );
 }

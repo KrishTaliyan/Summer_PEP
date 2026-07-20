@@ -11,17 +11,19 @@ import Signin from "./pages/Signin";
 function App() {
   return (
     <BrowserRouter>
-      <Navbar />
+  <Navbar />
 
-      <Routes>
-        <Route path="/" element={<About />} />
-        <Route path="/login" element={<Login />} />
-        <Route path="/signin" element={<Signin />} />
-        <Route path="/dashboard" element={<Dashboard />} />
-      </Routes>
+  <main className="flex-grow">
+    <Routes>
+      <Route path="/" element={<About />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/signin" element={<Signin />} />
+      <Route path="/dashboard" element={<Dashboard />} />
+    </Routes>
+  </main>
 
-      <Footer />
-    </BrowserRouter>
+  <Footer />
+</BrowserRouter>
   );
 }
 

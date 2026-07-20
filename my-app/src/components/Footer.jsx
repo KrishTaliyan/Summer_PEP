@@ -8,16 +8,16 @@ function Footer() {
     <footer
       className={`mt-10 py-5 text-center ${
         darkMode
-          ? "bg-gray-800 text-white"
-          : "bg-gray-200 text-black"
+          ? "bg-blue-500 text-white"
+          : "bg-red-600 text-black"
       }`}
     >
       <h2 className="text-lg font-semibold">
-        React Router Practice
+        Krish Taliyan
       </h2>
 
       <p className="text-sm">
-        © 2026 All Rights Reserved
+        Summer PEP
       </p>
     </footer>
   );

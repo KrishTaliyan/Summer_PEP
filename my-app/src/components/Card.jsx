@@ -16,7 +16,7 @@ function Card({ title, image, description }) {
           {description}
         </p>
 
-        <button className="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
+        <button className="bg-purple-600 text-white px-4 py-2 rounded hover:bg-green-700">
           Read More
         </button>
       </div>
